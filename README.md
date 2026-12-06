@@ -1,5 +1,7 @@
 # Flamingo File Tools
 
+[![israeldi/flamingo-file-tools-mcp MCP server](https://glama.ai/mcp/servers/israeldi/flamingo-file-tools-mcp/badges/score.svg)](https://glama.ai/mcp/servers/israeldi/flamingo-file-tools-mcp)
+
 Use four focused file-processing APIs from an MCP assistant. The local bridge reads a file you select, sends one deliberate request through RapidAPI, and saves new results in your selected folder.
 
 Version `0.1.0` is listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=flamingo-file-tools) under `io.github.israeldi/flamingo-file-tools`.
