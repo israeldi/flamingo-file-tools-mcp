@@ -6,6 +6,8 @@ Use four focused file-processing APIs from an MCP assistant. The local bridge re
 
 Version `0.1.0` is listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=flamingo-file-tools) under `io.github.israeldi/flamingo-file-tools`.
 
+[Verify the released bundle and choose a file workflow](https://israeldi.github.io/flamingo-file-tools/).
+
 | Task | API and subscription |
 | --- | --- |
 | Export supported MDB/ACCDB scalar tables to typed JSON or CSV ZIP | [Access File Extractor](https://rapidapi.com/IsraelDiego/api/access-file-extractor) |
