@@ -4,7 +4,7 @@
 
 Use four focused file-processing APIs from an MCP assistant. The local bridge reads a file you select, sends one deliberate request through RapidAPI, and saves new results in your selected folder.
 
-Version `0.1.0` is listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=flamingo-file-tools) under `io.github.israeldi/flamingo-file-tools`.
+Find Flamingo File Tools in the [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=flamingo-file-tools) under `io.github.israeldi/flamingo-file-tools`.
 
 [Verify the released bundle and choose a file workflow](https://israeldi.github.io/flamingo-file-tools/).
 

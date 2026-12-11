@@ -2,7 +2,7 @@
   "manifest_version": "0.3",
   "name": "flamingo-file-tools",
   "display_name": "Flamingo File Tools",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Access exports, HTML5 ZIP optimization, layered PDF stamps and ONIX previews via RapidAPI.",
   "long_description": "Connect an MCP assistant to four existing file-processing APIs. Select a local workspace and supply your own RapidAPI application key. Every processing operation requires explicit consent, uploads the chosen file through RapidAPI and consumes the selected API's allowance. Each API requires its own subscription. Capability discovery is local and needs no key. Originals are preserved; new artifacts stay in your workspace. ONIX results are review artifacts and do not update WooCommerce.",
   "author": { "name": "Israel Diego", "url": "https://github.com/israeldi" },
