@@ -11,6 +11,7 @@ import { StdioClientTransport } from '@modelcontextprotocol/sdk/client/stdio.js'
 
 const execute = promisify(execFile);
 const entry = fileURLToPath(new URL('../server/index.mjs', import.meta.url));
+const { version } = JSON.parse(await fs.readFile(new URL('../package.json', import.meta.url), 'utf8'));
 
 async function withAlias(run, context) {
   const temporary = await fs.mkdtemp(path.join(os.tmpdir(), 'flamingo-entrypoint-'));
@@ -34,7 +35,7 @@ test('CLI help executes through an actual symbolic-link entrypoint without crede
     const result = await execute(process.execPath, [alias, '--help'], {
       env: { PATH: process.env.PATH || '', RAPIDAPI_KEY: '', FLAMINGO_WORKSPACE_DIR: '' }, timeout: 10_000
     });
-    assert.match(result.stdout, /^Flamingo File Tools 0\.1\.0\n/);
+    assert.equal(result.stdout.split('\n', 1)[0], `Flamingo File Tools ${version}`);
     assert.equal(result.stderr, '');
   }, context);
 });
@@ -48,10 +49,12 @@ test('an actual symbolic-link entrypoint completes SDK stdio discovery and capab
     transport.stderr?.on('data', chunk => { stderr += chunk.toString(); });
     try {
       await client.connect(transport);
+      assert.equal(client.getServerVersion().version, version);
       const tools = (await client.listTools()).tools;
       assert.equal(tools.length, 6);
       const result = await client.callTool({ name: 'capabilities', arguments: {} });
       assert.notEqual(result.isError, true);
+      assert.equal(result.structuredContent.version, version);
       assert.equal(result.structuredContent.products.length, 4);
       assert.equal(stderr, '');
     } finally { await client.close(); }
