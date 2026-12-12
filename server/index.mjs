@@ -6,7 +6,7 @@ import { createProcessor, ToolError, TOOL_INPUT_SCHEMAS, TOOL_DESCRIPTIONS } fro
 
 export function createMcpServer({ processor, workspaceDir = process.env.FLAMINGO_WORKSPACE_DIR, apiKey = process.env.RAPIDAPI_KEY, transport } = {}) {
   const selected = processor || createProcessor({ workspaceDir, apiKey, transport });
-  const server = new McpServer({ name: 'flamingo-file-tools', version: '0.1.1' });
+  const server = new McpServer({ name: 'flamingo-file-tools', version: '0.1.2' });
   for (const [name, inputSchema] of Object.entries(TOOL_INPUT_SCHEMAS)) {
     server.registerTool(name, {
       title: name.replaceAll('_', ' '), description: TOOL_DESCRIPTIONS[name], inputSchema,
@@ -28,10 +28,10 @@ export function createMcpServer({ processor, workspaceDir = process.env.FLAMINGO
 
 export async function main(argv = process.argv.slice(2)) {
   if (argv.length === 1 && ['--help', '-h'].includes(argv[0])) {
-    process.stdout.write('Flamingo File Tools 0.1.1\n\nRun without arguments as a local stdio MCP server.\nEnvironment: FLAMINGO_WORKSPACE_DIR selects an existing directory; RAPIDAPI_KEY is your own subscribed application key.\nThe capabilities tool and this help need neither key nor network. Every processing call requires consent:true, sends the selected input through RapidAPI, and consumes the selected API plan allowance.\n');
+    process.stdout.write('Flamingo File Tools 0.1.2\n\nRun without arguments as a local stdio MCP server.\nEnvironment: FLAMINGO_WORKSPACE_DIR selects an existing directory; RAPIDAPI_KEY is your own subscribed application key.\nThe capabilities tool and this help need neither key nor network. Every processing call requires consent:true, sends the selected input through RapidAPI, and consumes the selected API plan allowance.\n');
     return;
   }
-  if (argv.length === 1 && ['--version', '-V'].includes(argv[0])) { process.stdout.write('0.1.1\n'); return; }
+  if (argv.length === 1 && ['--version', '-V'].includes(argv[0])) { process.stdout.write('0.1.2\n'); return; }
   if (argv.length !== 0) { process.stderr.write('Unsupported command. Use --help or run without arguments for stdio MCP.\n'); process.exitCode = 2; return; }
   const server = createMcpServer();
   await server.connect(new StdioServerTransport());

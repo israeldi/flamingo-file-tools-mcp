@@ -1,9 +1,9 @@
 {
-  "checked_at_utc": "2026-12-11T05:02:32.212Z",
-  "version": "0.1.1",
+  "checked_at_utc": "2026-12-12T19:08:26.271Z",
+  "version": "0.1.2",
   "bundle": "flamingo-file-tools.mcpb",
-  "bytes": 5117389,
-  "sha256": "5b2c38b9ede4f37d805bf0629a3d3fbe76fb9ecaf4c1f050421d215602b7030a",
+  "bytes": 5117728,
+  "sha256": "8649789a68b0f4d36944f661af236437d7b18d88a580950dec9c0936305452b9",
   "source_byte_parity": true,
   "production_dependencies_self_contained": true,
   "sdk_license_present": true,

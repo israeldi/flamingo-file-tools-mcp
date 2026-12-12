@@ -1,6 +1,6 @@
 {
   "name": "flamingo-file-tools-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "description": "Local MCP bridge for Access exports, HTML5 ZIP optimization, layered PDF stamps and ONIX previews through RapidAPI.",
   "type": "module",

@@ -3,7 +3,8 @@
   "name": "io.github.israeldi/flamingo-file-tools",
   "title": "Flamingo File Tools",
   "description": "Access tables, HTML5 ad ZIPs, layered PDF stamps and ONIX previews via RapidAPI.",
-  "version": "0.1.1",
+  "version": "0.1.2",
+  "websiteUrl": "https://israeldi.github.io/flamingo-file-tools/",
   "repository": {
     "url": "https://github.com/israeldi/flamingo-file-tools-mcp",
     "source": "github"
@@ -11,8 +12,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/israeldi/flamingo-file-tools-mcp/releases/download/v0.1.1/flamingo-file-tools.mcpb",
-      "fileSha256": "5b2c38b9ede4f37d805bf0629a3d3fbe76fb9ecaf4c1f050421d215602b7030a",
+      "identifier": "https://github.com/israeldi/flamingo-file-tools-mcp/releases/download/v0.1.2/flamingo-file-tools.mcpb",
+      "fileSha256": "8649789a68b0f4d36944f661af236437d7b18d88a580950dec9c0936305452b9",
       "transport": {
         "type": "stdio"
       }
