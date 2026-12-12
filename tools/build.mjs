@@ -29,6 +29,7 @@ const metadata = {
   title: 'Flamingo File Tools',
   description: 'Access tables, HTML5 ad ZIPs, layered PDF stamps and ONIX previews via RapidAPI.',
   version: pkg.version,
+  websiteUrl: 'https://israeldi.github.io/flamingo-file-tools/',
   repository: { url: 'https://github.com/israeldi/flamingo-file-tools-mcp', source: 'github' },
   packages: [{
     registryType: 'mcpb',
