@@ -8,12 +8,12 @@ Find Flamingo File Tools in the [Official MCP Registry](https://registry.modelco
 
 [Verify the released bundle and choose a file workflow](https://israeldi.github.io/flamingo-file-tools/).
 
-| Task | API and subscription |
-| --- | --- |
-| Export supported MDB/ACCDB scalar tables to typed JSON or CSV ZIP | [Access File Extractor](https://rapidapi.com/IsraelDiego/api/access-file-extractor) |
-| Reduce PNG/JPEG assets inside an HTML5 advertising ZIP and check a byte budget | [CreativePack](https://rapidapi.com/IsraelDiego/api/creativepack) |
-| Inspect or add visible text to a supported layered PDF | [PatternCopy PDF](https://rapidapi.com/IsraelDiego/api/patterncopy-pdf) |
-| Turn a supported ONIX request into an explicit book-update projection for review | [ShelfRelay ONIX](https://rapidapi.com/IsraelDiego/api/shelfrelay-onix) |
+| Task | API and subscription | Walkthrough without an API key |
+| --- | --- | --- |
+| Export supported MDB/ACCDB scalar tables to typed JSON or CSV ZIP | [Access File Extractor](https://rapidapi.com/IsraelDiego/api/access-file-extractor) | [Compare a CSV ZIP with typed JSON](https://github.com/israeldi/flamingo-api-examples/tree/1de73a725fcb6aaf3d85152c3149ebaf97f15ac4/access-export-formats) |
+| Reduce PNG/JPEG assets inside an HTML5 advertising ZIP and check a byte budget | [CreativePack](https://rapidapi.com/IsraelDiego/api/creativepack) | [Check a sample ZIP against a byte budget](https://israeldi.github.io/creativepack/#check-the-byte-budget-before-processing) |
+| Inspect or add visible text to a supported layered PDF | [PatternCopy PDF](https://rapidapi.com/IsraelDiego/api/patterncopy-pdf) | [Compare layers in an original and delivery PDF](https://israeldi.github.io/patterncopy/#compare-an-original-and-a-delivery-copy-offline) |
+| Turn a supported ONIX request into an explicit book-update projection for review | [ShelfRelay ONIX](https://rapidapi.com/IsraelDiego/api/shelfrelay-onix) | [Review one book update and its field evidence](https://israeldi.github.io/shelfrelay-onix/#run-a-one-book-check-offline) |
 
 The bridge is free source code. **Processing requires your own RapidAPI application key and a separate subscription to each API you use.** Review the current free compatibility allowance, paid plans and limits on its listing. Requests, failures and deliberate retries can consume allowance. There are no automatic processing calls on startup or tool discovery, and no automatic retries.
 
