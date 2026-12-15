@@ -27,6 +27,16 @@ Download the [current Flamingo File Tools MCPB bundle](https://github.com/israel
 
 For manual stdio installation, use Node.js 20 or later, clone this repository and run `npm ci --omit=dev --ignore-scripts`. Configure your client to run `node /absolute/path/to/server/index.mjs`, with `FLAMINGO_WORKSPACE_DIR` set to the selected folder and `RAPIDAPI_KEY` supplied through its private environment/credential configuration. Keep filled client configurations out of public repositories and support reports.
 
+### Use the skill with Skills CLI
+
+With Node.js 22.20 or later, run this from the project where you want to use the skill. The command selects `flamingo-file-tools` from the published `v0.1.2` tag.
+
+```bash
+npx skills@1.11.0 add israeldi/flamingo-file-tools-mcp@v0.1.2 --skill flamingo-file-tools
+```
+
+To see the available skill before installing it, replace `--skill flamingo-file-tools` with `--list`. Read the [skill source](https://github.com/israeldi/flamingo-file-tools-mcp/blob/v0.1.2/skills/flamingo-file-tools/SKILL.md) before use. The skill provides workflow instructions and temporary Python clients. File processing uses your own RapidAPI key and an active subscription to the selected API.
+
 ## Try a fictional example
 
 Copy the original files from [samples](./samples) into your workspace. They contain invented demonstration data. Their hashes and provenance are included. Start with `capabilities`; it needs no key and sends nothing.
