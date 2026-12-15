@@ -6,7 +6,7 @@ Use four focused file-processing APIs from an MCP assistant. The local bridge re
 
 Find Flamingo File Tools in the [Official MCP Registry](https://registry.modelcontextprotocol.io/?q=flamingo-file-tools) under `io.github.israeldi/flamingo-file-tools`. See its [TensorBlock MCP Index profile](https://tensorblock.co/mcp/servers/github-israeldi-flamingo-file-tools-mcp-fa20e47f) for the community directory entry.
 
-[Verify the released bundle and choose a file workflow](https://israeldi.github.io/flamingo-file-tools/).
+[Check the installation before adding an API key](#check-the-installation-before-adding-an-api-key) or [choose a file workflow](https://israeldi.github.io/flamingo-file-tools/).
 
 | Task | API and subscription | Walkthrough without an API key |
 | --- | --- | --- |
@@ -27,9 +27,15 @@ Before installing, [watch the fictional Access export walkthrough](https://israe
 
 To receive future bundle release notes, [subscribe to Flamingo File Tools releases in your feed reader](https://github.com/israeldi/flamingo-file-tools-mcp/releases.atom). You can also [browse past releases](https://github.com/israeldi/flamingo-file-tools-mcp/releases).
 
-Download the [current Flamingo File Tools MCPB bundle](https://github.com/israeldi/flamingo-file-tools-mcp/releases/latest/download/flamingo-file-tools.mcpb) and the [SHA-256 checksum file](https://github.com/israeldi/flamingo-file-tools-mcp/releases/latest/download/SHA256SUMS) into the same folder. Run `shasum -a 256 -c SHA256SUMS` in that folder to verify the bundle before opening it. The [latest official MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.israeldi%2Fflamingo-file-tools/versions/latest) lists the release version and bundle SHA-256. Open the bundle in a client that supports MCP bundles, choose a private workspace folder, and enter your application key only in the client's sensitive configuration field. MCPB support varies by client. This is a standard local stdio MCP server for clients supporting that transport; it is not a remote web connector.
+Download the [current Flamingo File Tools MCPB bundle](https://github.com/israeldi/flamingo-file-tools-mcp/releases/latest/download/flamingo-file-tools.mcpb) and the [SHA-256 checksum file](https://github.com/israeldi/flamingo-file-tools-mcp/releases/latest/download/SHA256SUMS) into the same folder. Run `shasum -a 256 -c SHA256SUMS` in that folder to verify the bundle before opening it. The [latest official MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.israeldi%2Fflamingo-file-tools/versions/latest) lists the release version and bundle SHA-256. Open the bundle in a client that supports MCP bundles and choose an empty private workspace folder for the first check. Leave the optional RapidAPI application key field empty. MCPB support varies by client. This is a standard local stdio MCP server for clients supporting that transport; it is not a remote web connector.
 
-For manual stdio installation, use Node.js 20 or later, clone this repository and run `npm ci --omit=dev --ignore-scripts`. Configure your client to run `node /absolute/path/to/server/index.mjs`, with `FLAMINGO_WORKSPACE_DIR` set to the selected folder and `RAPIDAPI_KEY` supplied through its private environment/credential configuration. Keep filled client configurations out of public repositories and support reports.
+For manual stdio installation, use Node.js 20 or later, clone this repository and run `npm ci --omit=dev --ignore-scripts`. Configure your client to run `node /absolute/path/to/server/index.mjs` with `FLAMINGO_WORKSPACE_DIR` set to the selected folder. Leave `RAPIDAPI_KEY` unset for the first check. Keep filled client configurations out of public repositories and support reports.
+
+### Check the installation before adding an API key
+
+Refresh the tools in your MCP client. It should list `capabilities`, `access_extract`, `creativepack_optimize`, `patterncopy_inspect`, `patterncopy_stamp`, and `shelfrelay_preview`. Call only `capabilities` with no arguments. It returns the server version, the supported file workflows, and their requirements. The check runs locally with an empty workspace and uses no RapidAPI requests.
+
+When you’re ready to process a file, add your RapidAPI application key through the client’s sensitive configuration field or private environment. Use an active subscription to the selected API.
 
 ### Use the skill with Skills CLI
 
@@ -43,7 +49,7 @@ To see the available skill before installing it, replace `--skill flamingo-file-
 
 ## Try a fictional example
 
-Copy the original files from [samples](./samples) into your workspace. They contain invented demonstration data. Their hashes and provenance are included. Start with `capabilities`; it needs no key and sends nothing.
+Copy the original files from [samples](./samples) into your workspace. They contain invented demonstration data, with hashes and provenance.
 
 Ask your assistant to inspect a particular sample, name the destination service, explain the upload and allowance, and wait for your consent before processing. Each processing call requires `consent: true`. For example:
 
