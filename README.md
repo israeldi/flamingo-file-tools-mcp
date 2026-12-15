@@ -23,6 +23,10 @@ The [free Agensi listing](https://www.agensi.io/skills/flamingo-file-tools-acces
 
 ## Install
 
+Before installing, [watch the fictional Access export walkthrough](https://israeldi.github.io/products/access-file-extractor-demo/) to see how the CSV ZIP and typed JSON represent the same tables. The recording is free to watch without an API key.
+
+To receive future bundle release notes, [subscribe to Flamingo File Tools releases in your feed reader](https://github.com/israeldi/flamingo-file-tools-mcp/releases.atom). You can also [browse past releases](https://github.com/israeldi/flamingo-file-tools-mcp/releases).
+
 Download the [current Flamingo File Tools MCPB bundle](https://github.com/israeldi/flamingo-file-tools-mcp/releases/latest/download/flamingo-file-tools.mcpb) and the [SHA-256 checksum file](https://github.com/israeldi/flamingo-file-tools-mcp/releases/latest/download/SHA256SUMS) into the same folder. Run `shasum -a 256 -c SHA256SUMS` in that folder to verify the bundle before opening it. The [latest official MCP Registry record](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.israeldi%2Fflamingo-file-tools/versions/latest) lists the release version and bundle SHA-256. Open the bundle in a client that supports MCP bundles, choose a private workspace folder, and enter your application key only in the client's sensitive configuration field. MCPB support varies by client. This is a standard local stdio MCP server for clients supporting that transport; it is not a remote web connector.
 
 For manual stdio installation, use Node.js 20 or later, clone this repository and run `npm ci --omit=dev --ignore-scripts`. Configure your client to run `node /absolute/path/to/server/index.mjs`, with `FLAMINGO_WORKSPACE_DIR` set to the selected folder and `RAPIDAPI_KEY` supplied through its private environment/credential configuration. Keep filled client configurations out of public repositories and support reports.
